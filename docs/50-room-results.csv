@@ -1,0 +1,51 @@
+Room,Name,Easy clear,Hard clear,Easy max ms,Hard max ms
+1,First Flip,Pass,Pass,11.008,10.916
+2,Over The Wall,Pass,Pass,11.524,11.436
+3,Under And Over,Pass,Pass,12.14,12.048
+4,Switchback,Pass,Pass,11.972,11.884
+5,The Gallery,Pass,Pass,12.168,12.072
+6,The Weave,Pass,Pass,12.068,11.98
+7,The Fold,Pass,Pass,11.744,11.652
+8,Twin Crossings,Pass,Pass,12.772,12.676
+9,Switchyard,Pass,Pass,12.34,12.252
+10,The Knot,Pass,Pass,11.896,11.8
+11,The Hook,Pass,Pass,11.832,11.744
+12,The Overpass,Pass,Pass,12.532,12.444
+13,Double Back,Pass,Pass,12.544,12.456
+14,The Loom,Pass,Pass,12.248,12.16
+15,The Labyrinth,Pass,Pass,12.92,12.828
+16,The Needle,Pass,Pass,12.688,12.6
+17,The Spindle,Pass,Pass,12.74,12.644
+18,Hourglass,Pass,Pass,12.888,12.796
+19,High Wire,Pass,Pass,12.904,12.812
+20,Grand Junction,Pass,Pass,13.728,13.612
+21,The Plunge,Pass,Pass,13.184,13.068
+22,Double Take,Pass,Pass,13.28,13.2
+23,Cross Stitch,Pass,Pass,13.384,13.304
+24,The Rhino,Pass,Pass,13.096,13.016
+25,The Lattice,Pass,Pass,13.24,13.16
+26,The Climb,Pass,Pass,13.284,13.168
+27,Undertow,Pass,Pass,13.232,13.152
+28,The Viaduct,Pass,Pass,13.624,13.508
+29,Fishhook,Pass,Pass,13.652,13.572
+30,The Crown,Pass,Pass,13.828,13.748
+31,The Long Way,Pass,Pass,13.896,13.816
+32,Close Shave,Pass,Pass,13.972,13.892
+33,Drawbridge,Pass,Pass,13.988,13.908
+34,Crosswind,Pass,Pass,13.896,13.816
+35,The Vault,Pass,Pass,13.76,13.672
+36,Keyhole,Pass,Pass,13.808,13.664
+37,Portside,Pass,Pass,13.764,13.664
+38,Starboard,Pass,Pass,14.02,13.94
+39,The Narrows,Pass,Pass,14.088,14.008
+40,The Lockpick,Pass,Pass,14.208,14.128
+41,Round Trip,Pass,Pass,13.872,13.792
+42,The Bellows,Pass,Pass,14.02,13.94
+43,Scissor Lift,Pass,Pass,14.144,14.064
+44,Hairpin,Pass,Pass,13.708,13.628
+45,The Tangle,Pass,Pass,13.98,13.892
+46,Turnstile,Pass,Pass,14.128,14.048
+47,Deep Dive,Pass,Pass,13.92,13.84
+48,The Gauntlet,Pass,Pass,14.372,14.292
+49,Last Holdout,Pass,Pass,14.368,14.288
+50,Full Tilt,Pass,Pass,13.944,13.828

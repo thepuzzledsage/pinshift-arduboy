@@ -1,0 +1,197 @@
+Pinshift Source-Available License
+Version 1.0
+
+Copyright © 2026 E.L. Pineau · House of Pineau
+
+All rights reserved, except as expressly granted by this license or otherwise permitted by applicable law.
+
+1. Scope
+
+This license applies to the original material contained in Pinshift, including its source code, executable game, original artwork, character designs, animations, puzzle layouts, documentation and accompanying creative materials, to the extent that such material is owned or controlled by the copyright holder.
+
+Third-party software and materials remain subject to their respective licenses.
+
+2. Free personal use
+
+Permission is granted, worldwide and without charge, to any individual to:
+
+- Download and play Pinshift.
+- Install Pinshift on compatible personal hardware.
+- Play Pinshift through compatible emulators.
+- Make personal and archival backup copies.
+- Compile the source code for personal use.
+- Modify and experiment with the game privately.
+- Transfer personal copies between devices.
+
+No purchase, subscription, registration or donation is required.
+
+3. Free community distribution
+
+Permission is granted to reproduce and distribute the unmodified game and unmodified source code without charge for noncommercial purposes.
+
+Permitted distribution includes:
+
+- Free Arduboy FX game collections.
+- Community-maintained game libraries.
+- Noncommercial preservation archives.
+- Educational repositories.
+- Free software download directories.
+- Personal sharing between players.
+
+Distributors must:
+
+1. Preserve the original authorship and copyright notices.
+2. Include this license and all applicable third-party notices with the distribution.
+3. Preserve the title, artwork and creative identity of the game.
+4. Provide access to any corresponding source materials required by third-party licenses.
+5. Avoid representing their distribution as an official House of Pineau release without authorization.
+
+Technical changes necessary to package an otherwise unmodified game into a compatible collection are permitted, provided they do not alter its gameplay, audiovisual content, authorship or functionality.
+
+4. Source code and educational use
+
+The source code is made available for transparency, education, preservation, research and personal experimentation.
+
+Permission is granted to:
+
+- Read and study the source code.
+- Examine its mathematical and physical implementations.
+- Compile and debug the game.
+- Create private modifications and experimental versions.
+- Discuss and teach the techniques demonstrated by the project.
+- Submit proposed corrections and improvements to the copyright holder.
+
+Nothing in this license restricts the independent implementation of mathematical principles, algorithms, programming techniques, game mechanics or other ideas that are not protected by applicable law.
+
+Public distribution of modified versions requires prior written permission, except where separate third-party licenses or applicable law provide otherwise.
+
+5. Commercial restrictions
+
+Except for the media permissions granted in Section 7, prior written permission is required to:
+
+- Sell copies of Pinshift.
+- Charge for access to Pinshift.
+- Include Pinshift in commercially distributed software collections.
+- Include Pinshift as preinstalled content on commercially sold hardware.
+- Distribute commercial ports or adaptations.
+- Incorporate protected portions of Pinshift into another commercial product.
+- Manufacture or sell merchandise using its protected original artwork or characters.
+
+A distributor may accept voluntary donations for general community activities, provided access to Pinshift remains free and donations are neither required nor presented as payment for the game.
+
+These restrictions apply only to material covered by this license.
+
+6. Artwork, characters and creative identity
+
+The copyright holder reserves all applicable rights in Pinshift's original creative materials, including:
+
+- Runner's original visual design and expressions.
+- Title-screen artwork.
+- Victory-screen artwork.
+- Original pixel artwork and animations.
+- Original graphical interface elements.
+- Protectable creative aspects of the puzzle designs and their arrangement.
+
+These materials may not be extracted and redistributed as standalone assets, incorporated into unrelated projects, or used commercially without prior written permission, except as otherwise permitted by this license or law.
+
+No trademark rights are granted by this license.
+
+Accurate use of the Pinshift and House of Pineau names to identify, discuss, review or distribute the game as permitted by this license is allowed.
+
+7. Streaming, reviews and media coverage
+
+Permission is expressly granted to create and publish:
+
+- Gameplay recordings.
+- Livestreams.
+- Reviews and articles.
+- Tutorials and walkthroughs.
+- Screenshots and gameplay clips.
+- Documentaries and development analyses.
+- Speedruns and challenge videos.
+- Educational presentations.
+
+These activities may be monetized through advertising, sponsorships, subscriptions or voluntary donations.
+
+Reasonable attribution is requested wherever practical.
+
+Media coverage must not falsely imply sponsorship, endorsement or an official relationship with the copyright holder.
+
+Nothing in this section limits independent commentary, criticism or other rights provided by law.
+
+8. Contributions and community improvements
+
+Bug reports, suggestions, proposed improvements and contributions are welcome.
+
+Public repository forks and development branches created for reviewing the project or proposing contributions are permitted.
+
+Contributors retain ownership of their original contributions. By intentionally submitting a contribution for inclusion in Pinshift, the contributor grants E.L. Pineau a perpetual, worldwide, nonexclusive, royalty-free right to use, reproduce, modify, distribute, sublicense and commercially exploit that contribution as part of Pinshift and related adaptations.
+
+Contributors must have the authority to grant these permissions.
+
+Submission does not guarantee acceptance or inclusion.
+
+9. Third-party software
+
+Pinshift incorporates and uses independently developed software components.
+
+Those components remain governed by their respective licenses. This license does not replace, restrict or supersede any rights granted under those licenses.
+
+Where necessary to comply with applicable third-party licenses, recipients are expressly permitted to:
+
+- Modify the combined work for their own use.
+- Replace or modify third-party libraries.
+- Recompile and relink the game with compatible modified libraries.
+- Reverse engineer the combined work for the purpose of debugging such modifications.
+- Exercise all additional rights granted by the relevant third-party licenses.
+
+Third-party copyright notices, license texts and required source materials must accompany distributions as applicable.
+
+10. Attribution
+
+The preferred attribution is:
+
+    Pinshift
+    Created by E.L. Pineau
+    House of Pineau
+    Copyright © 2026 E.L. Pineau
+
+Attribution may appear in accompanying documentation, collection metadata, distribution pages or other reasonably accessible locations.
+
+Distributors are not required to modify the in-game presentation to add attribution.
+
+11. Additional permissions
+
+The copyright holder may grant separate written permissions, commercial licenses or other arrangements at their discretion.
+
+The copyright holder retains the right to develop and distribute future editions, adaptations, sequels, ports and commercial versions of Pinshift.
+
+12. Duration and termination
+
+The permissions granted under this license continue for the duration of the applicable copyright, provided its conditions are followed.
+
+If a recipient violates this license, their permissions terminate. Permissions are automatically reinstated if a first violation is corrected within 30 days of receiving notice from the copyright holder.
+
+Termination does not affect rights independently granted by third-party licenses or applicable law.
+
+Future license revisions do not withdraw permissions already granted for previously released versions.
+
+13. Disclaimer of warranty
+
+Pinshift is provided as available, without warranty of any kind, express or implied, including warranties of merchantability, fitness for a particular purpose, compatibility and non-infringement, to the extent permitted by applicable law.
+
+Users assume responsibility for installing and operating the software on their devices.
+
+14. Limitation of liability
+
+To the maximum extent permitted by applicable law, the copyright holder shall not be liable for damages arising from the use, inability to use, installation, modification or distribution of Pinshift, including loss of data or damage to equipment.
+
+This provision does not exclude liability that cannot lawfully be excluded.
+
+15. General provisions
+
+Any rights not expressly granted remain reserved.
+
+If a provision of this license is found unenforceable, the remaining provisions continue in effect to the extent permitted by law.
+
+Nothing in this license restricts fair use, fair dealing, statutory exceptions or other rights that cannot lawfully be restricted.
