@@ -6,7 +6,7 @@
 
 Watch where Runner bounces. Flip a diagonal deflector and see where the next bounce leads. Can you turn a loop into a path to the flashing exit?
 
-**[Download Pinshift.hex](https://github.com/thepuzzledsage/pinshift-arduboy/releases/download/v1.0.0/Pinshift.hex)** · [Version 1.0.0, sources and checksums](https://github.com/thepuzzledsage/pinshift-arduboy/releases/tag/v1.0.0)
+**[Play in your browser](https://thepuzzledsage.itch.io/pinshift)** · **[Download Pinshift.hex](https://github.com/thepuzzledsage/pinshift-arduboy/releases/download/v1.0.0/Pinshift.hex)** · [Version 1.0.0, sources and checksums](https://github.com/thepuzzledsage/pinshift-arduboy/releases/tag/v1.0.0)
 
 ![Runner moving through Room 3, with the portrait following along](docs/media/runner.gif)
 
